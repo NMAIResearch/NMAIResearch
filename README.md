@@ -11,7 +11,7 @@ Start here:
 
 [Website](https://nmairesearch.com/) · [Hugging Face](https://huggingface.co/NMAIResearch) · [ORCID](https://orcid.org/0009-0003-4213-7769) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0003-4213-7769%22)
 
-## Not a coder? Me neither
+### Let your agent show you around
 
 Tell your agent what you are interested in, and it looks whether something here can help; what you try is up to you. Copy this to your agent:
 
