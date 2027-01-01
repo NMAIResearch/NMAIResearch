@@ -2,7 +2,7 @@
 
 ## Summary
 
-NMAI Research publishes AI-assisted research, model experiments, small local tools and creative work, all in public repositories with open-access deposits on Zenodo. It is for readers, researchers and builders looking for reproducible notes, interactive browser explorers, workstation tools for AI agents, or browser games. Everything here is open to browse with no account or installation needed; individual repositories list what each tool or study requires.
+AI-assisted research, model experiments and creative production. Open-access research, tools and source code, with project-specific version records.
 
 ## Use
 
@@ -36,17 +36,3 @@ read, show or ask for passwords or keys. If you cannot open pages, tell me which
 open, one at a time. At the end, tell me in one sentence what you really looked at.
 ```
 
-## AI assistance and interests
-
-The author directed the work and approved this version for release.
-
-| Model, maker | Harness | Work done | Its maker's interest |
-|---|---|---|---|
-| Claude Opus 5.6, Anthropic | not recorded | Start here list, agent prompt draft, wording updates | Anthropic is a subject of research papers and tools linked from this page. |
-| Claude Opus 4.8, 5 and 5.5, Anthropic | Claude Code CLI, version not recorded; in part not recorded | Initial profile draft, rewrite, shortening, link updates | As above |
-| GPT-5.6 Sol and GPT-6, OpenAI | not recorded | Earlier profile draft and link updates | OpenAI is a subject of research papers and tools linked from this page. |
-| Model not recorded, Google | Antigravity, version not recorded | Earlier profile draft, header and link updates | Google is a subject of research papers and tools linked from this page. |
-| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page | As above |
-| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | Anthropic is a subject of research papers and tools linked from this page. |
-
-These models are not neutral, and AI errors may survive review.
